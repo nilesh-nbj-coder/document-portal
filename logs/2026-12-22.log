@@ -1,0 +1,132 @@
+{"user_id": 123, "filename": "report.pdf", "timestamp": "2026-12-21T19:50:12.016743Z", "level": "info", "event": "User uploaded a file"}
+{"error": "File not found", "user_id": 123, "timestamp": "2026-12-21T19:50:12.016930Z", "level": "error", "event": "Failed to process PDF"}
+{"user_id": 123, "filename": "report.pdf", "timestamp": "2026-12-21T19:50:20.182819Z", "level": "info", "event": "User uploaded a file"}
+{"error": "File not found", "user_id": 123, "timestamp": "2026-12-21T19:50:20.183027Z", "level": "error", "event": "Failed to process PDF"}
+{"timestamp": "2026-12-21T19:55:31.185854Z", "level": "info", "event": "Serving UI homepage."}
+{"timestamp": "2026-12-21T20:00:44.601203Z", "level": "info", "event": "Serving UI homepage."}
+{"timestamp": "2026-12-21T20:03:04.981704Z", "level": "info", "event": "Serving UI homepage."}
+{"timestamp": "2026-12-21T20:03:15.756572Z", "level": "info", "event": "Serving UI homepage."}
+{"timestamp": "2026-12-21T20:10:51.543977Z", "level": "info", "event": "Serving UI homepage."}
+{"timestamp": "2026-12-21T20:11:31.467935Z", "level": "info", "event": "Serving UI homepage."}
+{"timestamp": "2026-12-21T20:11:38.747279Z", "level": "info", "event": "Serving UI homepage."}
+{"timestamp": "2026-12-21T20:11:39.729381Z", "level": "info", "event": "Serving UI homepage."}
+{"timestamp": "2026-12-21T20:15:32.806044Z", "level": "info", "event": "Serving UI homepage."}
+HTTP Request: GET http://testserver/ "HTTP/1.1 200 OK"
+{"timestamp": "2026-12-21T20:16:12.013280Z", "level": "info", "event": "Serving UI homepage."}
+{"timestamp": "2026-12-21T20:16:23.127879Z", "level": "info", "event": "Received file for analysis: Wipro_Agentic_AI_Architect_Interview_Guide.pdf"}
+{"session_id": "session_20261222_014623_92757189", "session_path": "D:\\AI Projects\\ProjectPractice\\Document_Portal\\data\\document_analysis\\session_20261222_014623_92757189", "timestamp": "2026-12-21T20:16:23.133421Z", "level": "info", "event": "DocHandler initialized"}
+{"file": "Wipro_Agentic_AI_Architect_Interview_Guide.pdf", "save_path": "D:\\AI Projects\\ProjectPractice\\Document_Portal\\data\\document_analysis\\session_20261222_014623_92757189\\Wipro_Agentic_AI_Architect_Interview_Guide.pdf", "session_id": "session_20261222_014623_92757189", "timestamp": "2026-12-21T20:16:23.134479Z", "level": "info", "event": "PDF saved successfully"}
+{"pdf_path": "D:\\AI Projects\\ProjectPractice\\Document_Portal\\data\\document_analysis\\session_20261222_014623_92757189\\Wipro_Agentic_AI_Architect_Interview_Guide.pdf", "session_id": "session_20261222_014623_92757189", "pages": 15, "timestamp": "2026-12-21T20:16:23.180678Z", "level": "info", "event": "PDF read successfully"}
+{"timestamp": "2026-12-21T20:16:23.182553Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2026-12-21T20:16:23.182743Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"timestamp": "2026-12-21T20:16:23.182823Z", "level": "info", "event": "Loaded GOOGLE_API_KEY from individual env var"}
+{"timestamp": "2026-12-21T20:16:23.182888Z", "level": "info", "event": "Loaded OPENAI_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_EH...", "GOOGLE_API_KEY": "AQ.Ab8...", "OPENAI_API_KEY": "sk-pro..."}, "timestamp": "2026-12-21T20:16:23.182951Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["faiss_db", "embedding_model", "retriever", "llm"], "timestamp": "2026-12-21T20:16:23.184592Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "openai/gpt-oss-20b", "timestamp": "2026-12-21T20:16:23.184742Z", "level": "info", "event": "Loading LLM"}
+{"timestamp": "2026-12-21T20:16:23.359856Z", "level": "info", "event": "DocumentAnalyzer initialized successfully"}
+{"timestamp": "2026-12-21T20:16:23.360187Z", "level": "info", "event": "Meta-data analysis chain initialized"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+{"error": "Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01kpp2rwr9eqwrbb8rpbr22eym` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8956, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}", "timestamp": "2026-12-21T20:16:23.488377Z", "level": "error", "event": "Metadata analysis failed"}
+{"exc_info": true, "timestamp": "2026-12-21T20:16:23.626845Z", "level": "error", "event": "Error during document analysis"}
+{"timestamp": "2026-12-21T20:17:46.421366Z", "level": "info", "event": "Received file for analysis: RAG_Chunking_Guide_and_Python_Implementations (1).pdf"}
+{"session_id": "session_20261222_014746_9043d025", "session_path": "D:\\AI Projects\\ProjectPractice\\Document_Portal\\data\\document_analysis\\session_20261222_014746_9043d025", "timestamp": "2026-12-21T20:17:46.424459Z", "level": "info", "event": "DocHandler initialized"}
+{"file": "RAG_Chunking_Guide_and_Python_Implementations (1).pdf", "save_path": "D:\\AI Projects\\ProjectPractice\\Document_Portal\\data\\document_analysis\\session_20261222_014746_9043d025\\RAG_Chunking_Guide_and_Python_Implementations (1).pdf", "session_id": "session_20261222_014746_9043d025", "timestamp": "2026-12-21T20:17:46.430344Z", "level": "info", "event": "PDF saved successfully"}
+{"pdf_path": "D:\\AI Projects\\ProjectPractice\\Document_Portal\\data\\document_analysis\\session_20261222_014746_9043d025\\RAG_Chunking_Guide_and_Python_Implementations (1).pdf", "session_id": "session_20261222_014746_9043d025", "pages": 10, "timestamp": "2026-12-21T20:17:46.475199Z", "level": "info", "event": "PDF read successfully"}
+{"timestamp": "2026-12-21T20:17:46.476361Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2026-12-21T20:17:46.476870Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"timestamp": "2026-12-21T20:17:46.477027Z", "level": "info", "event": "Loaded GOOGLE_API_KEY from individual env var"}
+{"timestamp": "2026-12-21T20:17:46.477143Z", "level": "info", "event": "Loaded OPENAI_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_EH...", "GOOGLE_API_KEY": "AQ.Ab8...", "OPENAI_API_KEY": "sk-pro..."}, "timestamp": "2026-12-21T20:17:46.477235Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["faiss_db", "embedding_model", "retriever", "llm"], "timestamp": "2026-12-21T20:17:46.481205Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "openai/gpt-oss-20b", "timestamp": "2026-12-21T20:17:46.481513Z", "level": "info", "event": "Loading LLM"}
+{"timestamp": "2026-12-21T20:17:46.527863Z", "level": "info", "event": "DocumentAnalyzer initialized successfully"}
+{"timestamp": "2026-12-21T20:17:46.528164Z", "level": "info", "event": "Meta-data analysis chain initialized"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"keys": ["Summary", "Title", "Author", "DateCreated", "LastModifiedDate", "Publisher", "Language", "PageCount", "SentimentTone"], "timestamp": "2026-12-21T20:17:48.000871Z", "level": "info", "event": "Metadata extraction successful"}
+{"timestamp": "2026-12-21T20:17:48.001231Z", "level": "info", "event": "Document analysis complete."}
+{"timestamp": "2026-12-21T20:18:12.982938Z", "level": "info", "event": "Comparing files: RAG_Chunking_Guide_and_Python_Implementations (1).pdf vs AI 103 Priya.pdf"}
+{"session_path": "data\\document_compare\\session_20261222_014812_0b716d70", "timestamp": "2026-12-21T20:18:12.984262Z", "level": "info", "event": "DocumentComparator initialized"}
+{"reference": "data\\document_compare\\session_20261222_014812_0b716d70\\RAG_Chunking_Guide_and_Python_Implementations (1).pdf", "actual": "data\\document_compare\\session_20261222_014812_0b716d70\\AI 103 Priya.pdf", "session": "session_20261222_014812_0b716d70", "timestamp": "2026-12-21T20:18:12.986010Z", "level": "info", "event": "Files saved"}
+{"file": "data\\document_compare\\session_20261222_014812_0b716d70\\AI 103 Priya.pdf", "pages": 0, "timestamp": "2026-12-21T20:18:13.010098Z", "level": "info", "event": "PDF read successfully"}
+{"file": "data\\document_compare\\session_20261222_014812_0b716d70\\RAG_Chunking_Guide_and_Python_Implementations (1).pdf", "pages": 10, "timestamp": "2026-12-21T20:18:13.052374Z", "level": "info", "event": "PDF read successfully"}
+{"count": 2, "session": "session_20261222_014812_0b716d70", "timestamp": "2026-12-21T20:18:13.052825Z", "level": "info", "event": "Documents combined"}
+{"timestamp": "2026-12-21T20:18:13.056269Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2026-12-21T20:18:13.056613Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"timestamp": "2026-12-21T20:18:13.057261Z", "level": "info", "event": "Loaded GOOGLE_API_KEY from individual env var"}
+{"timestamp": "2026-12-21T20:18:13.057610Z", "level": "info", "event": "Loaded OPENAI_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_EH...", "GOOGLE_API_KEY": "AQ.Ab8...", "OPENAI_API_KEY": "sk-pro..."}, "timestamp": "2026-12-21T20:18:13.057848Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["faiss_db", "embedding_model", "retriever", "llm"], "timestamp": "2026-12-21T20:18:13.060801Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "openai/gpt-oss-20b", "timestamp": "2026-12-21T20:18:13.061061Z", "level": "info", "event": "Loading LLM"}
+{"model": "ChatGroq(metadata={'lc_versions': {'langchain-core': '1.9.4', 'langchain': '1.6.0', 'langchain-groq': '1.2.1'}}, profile={'name': 'GPT OSS 20B', 'release_date': '2025-08-05', 'last_updated': '2025-08-05', 'open_weights': True, 'max_input_tokens': 131072, 'max_output_tokens': 65536, 'text_inputs': True, 'image_inputs': False, 'audio_inputs': False, 'video_inputs': False, 'text_outputs': True, 'image_outputs': False, 'audio_outputs': False, 'video_outputs': False, 'reasoning_output': True, 'tool_calling': True, 'structured_output': True, 'attachment': False, 'temperature': True}, client=<groq.resources.chat.completions.Completions object at 0x000002BBAE048F50>, async_client=<groq.resources.chat.completions.AsyncCompletions object at 0x000002BBAE049950>, model_name='openai/gpt-oss-20b', temperature=1e-08, model_kwargs={}, groq_api_key=SecretStr('**********'))", "timestamp": "2026-12-21T20:18:13.108532Z", "level": "info", "event": "DocumentComparatorLLM initialized"}
+{"timestamp": "2026-12-21T20:18:13.110602Z", "level": "info", "event": "Invoking document comparison LLM chain"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"response_preview": "[]", "timestamp": "2026-12-21T20:18:14.445959Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2026-12-21T20:18:14.447793Z", "level": "info", "event": "Document comparison completed."}
+{"timestamp": "2026-12-21T20:18:20.289282Z", "level": "info", "event": "Comparing files: RAG_Chunking_Guide_and_Python_Implementations (1).pdf vs AI 103 Priya.pdf"}
+{"session_path": "data\\document_compare\\session_20261222_014820_ade0e82a", "timestamp": "2026-12-21T20:18:20.293586Z", "level": "info", "event": "DocumentComparator initialized"}
+{"reference": "data\\document_compare\\session_20261222_014820_ade0e82a\\RAG_Chunking_Guide_and_Python_Implementations (1).pdf", "actual": "data\\document_compare\\session_20261222_014820_ade0e82a\\AI 103 Priya.pdf", "session": "session_20261222_014820_ade0e82a", "timestamp": "2026-12-21T20:18:20.296748Z", "level": "info", "event": "Files saved"}
+{"file": "data\\document_compare\\session_20261222_014820_ade0e82a\\AI 103 Priya.pdf", "pages": 0, "timestamp": "2026-12-21T20:18:20.314850Z", "level": "info", "event": "PDF read successfully"}
+{"file": "data\\document_compare\\session_20261222_014820_ade0e82a\\RAG_Chunking_Guide_and_Python_Implementations (1).pdf", "pages": 10, "timestamp": "2026-12-21T20:18:20.348679Z", "level": "info", "event": "PDF read successfully"}
+{"count": 2, "session": "session_20261222_014820_ade0e82a", "timestamp": "2026-12-21T20:18:20.348995Z", "level": "info", "event": "Documents combined"}
+{"timestamp": "2026-12-21T20:18:20.350407Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2026-12-21T20:18:20.350534Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"timestamp": "2026-12-21T20:18:20.350742Z", "level": "info", "event": "Loaded GOOGLE_API_KEY from individual env var"}
+{"timestamp": "2026-12-21T20:18:20.350917Z", "level": "info", "event": "Loaded OPENAI_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_EH...", "GOOGLE_API_KEY": "AQ.Ab8...", "OPENAI_API_KEY": "sk-pro..."}, "timestamp": "2026-12-21T20:18:20.351077Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["faiss_db", "embedding_model", "retriever", "llm"], "timestamp": "2026-12-21T20:18:20.353347Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "openai/gpt-oss-20b", "timestamp": "2026-12-21T20:18:20.353712Z", "level": "info", "event": "Loading LLM"}
+{"model": "ChatGroq(metadata={'lc_versions': {'langchain-core': '1.9.4', 'langchain': '1.6.0', 'langchain-groq': '1.2.1'}}, profile={'name': 'GPT OSS 20B', 'release_date': '2025-08-05', 'last_updated': '2025-08-05', 'open_weights': True, 'max_input_tokens': 131072, 'max_output_tokens': 65536, 'text_inputs': True, 'image_inputs': False, 'audio_inputs': False, 'video_inputs': False, 'text_outputs': True, 'image_outputs': False, 'audio_outputs': False, 'video_outputs': False, 'reasoning_output': True, 'tool_calling': True, 'structured_output': True, 'attachment': False, 'temperature': True}, client=<groq.resources.chat.completions.Completions object at 0x000002BBADEF3100>, async_client=<groq.resources.chat.completions.AsyncCompletions object at 0x000002BBADEF3A80>, model_name='openai/gpt-oss-20b', temperature=1e-08, model_kwargs={}, groq_api_key=SecretStr('**********'))", "timestamp": "2026-12-21T20:18:20.394615Z", "level": "info", "event": "DocumentComparatorLLM initialized"}
+{"timestamp": "2026-12-21T20:18:20.397878Z", "level": "info", "event": "Invoking document comparison LLM chain"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+Retrying request to /openai/v1/chat/completions in 32.000000 seconds
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"response_preview": "[]", "timestamp": "2026-12-21T20:18:55.125880Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2026-12-21T20:18:55.126994Z", "level": "info", "event": "Document comparison completed."}
+{"timestamp": "2026-12-21T20:19:36.076795Z", "level": "info", "event": "Indexing chat session. Session ID: None, Files: ['Wipro_Agentic_AI_Architect_Interview_Guide.pdf']"}
+{"timestamp": "2026-12-21T20:19:36.079234Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2026-12-21T20:19:36.079403Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"timestamp": "2026-12-21T20:19:36.079523Z", "level": "info", "event": "Loaded GOOGLE_API_KEY from individual env var"}
+{"timestamp": "2026-12-21T20:19:36.079605Z", "level": "info", "event": "Loaded OPENAI_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_EH...", "GOOGLE_API_KEY": "AQ.Ab8...", "OPENAI_API_KEY": "sk-pro..."}, "timestamp": "2026-12-21T20:19:36.079720Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["faiss_db", "embedding_model", "retriever", "llm"], "timestamp": "2026-12-21T20:19:36.081361Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20261222_014936_a379d0df", "temp_dir": "data\\session_20261222_014936_a379d0df", "faiss_dir": "faiss_index\\session_20261222_014936_a379d0df", "sessionized": true, "timestamp": "2026-12-21T20:19:36.082743Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "Wipro_Agentic_AI_Architect_Interview_Guide.pdf", "saved_as": "data\\session_20261222_014936_a379d0df\\5d12f49c.pdf", "timestamp": "2026-12-21T20:19:36.088936Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 15, "timestamp": "2026-12-21T20:19:36.848930Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 53, "chunk_size": 1000, "overlap": 200, "timestamp": "2026-12-21T20:19:36.851912Z", "level": "info", "event": "Documents split"}
+{"model": "text-embedding-3-small", "timestamp": "2026-12-21T20:19:36.852435Z", "level": "info", "event": "Loading embedding model"}
+HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+Loading faiss with AVX2 support.
+Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+Loading faiss.
+Successfully loaded faiss.
+HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+{"added": 1, "index": "faiss_index\\session_20261222_014936_a379d0df", "timestamp": "2026-12-21T20:19:39.576012Z", "level": "info", "event": "FAISS index updated"}
+{"timestamp": "2026-12-21T20:19:39.576919Z", "level": "info", "event": "Index created successfully for session: session_20261222_014936_a379d0df"}
+{"timestamp": "2026-12-21T20:19:42.631866Z", "level": "info", "event": "Received chat query: 'What are prompt injection attacks, and how would you prevent them?' | session: session_20261222_014936_a379d0df"}
+{"timestamp": "2026-12-21T20:19:42.637026Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2026-12-21T20:19:42.638757Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"timestamp": "2026-12-21T20:19:42.639244Z", "level": "info", "event": "Loaded GOOGLE_API_KEY from individual env var"}
+{"timestamp": "2026-12-21T20:19:42.639341Z", "level": "info", "event": "Loaded OPENAI_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_EH...", "GOOGLE_API_KEY": "AQ.Ab8...", "OPENAI_API_KEY": "sk-pro..."}, "timestamp": "2026-12-21T20:19:42.639487Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["faiss_db", "embedding_model", "retriever", "llm"], "timestamp": "2026-12-21T20:19:42.645379Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "openai/gpt-oss-20b", "timestamp": "2026-12-21T20:19:42.646263Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20261222_014936_a379d0df", "timestamp": "2026-12-21T20:19:42.683370Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20261222_014936_a379d0df", "timestamp": "2026-12-21T20:19:42.683752Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2026-12-21T20:19:42.685494Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2026-12-21T20:19:42.686250Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"timestamp": "2026-12-21T20:19:42.686468Z", "level": "info", "event": "Loaded GOOGLE_API_KEY from individual env var"}
+{"timestamp": "2026-12-21T20:19:42.686578Z", "level": "info", "event": "Loaded OPENAI_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_EH...", "GOOGLE_API_KEY": "AQ.Ab8...", "OPENAI_API_KEY": "sk-pro..."}, "timestamp": "2026-12-21T20:19:42.686918Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["faiss_db", "embedding_model", "retriever", "llm"], "timestamp": "2026-12-21T20:19:42.689137Z", "level": "info", "event": "YAML config loaded"}
+{"model": "text-embedding-3-small", "timestamp": "2026-12-21T20:19:42.689439Z", "level": "info", "event": "Loading embedding model"}
+{"session_id": "session_20261222_014936_a379d0df", "timestamp": "2026-12-21T20:19:42.732113Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index\\session_20261222_014936_a379d0df", "index_name": "index", "k": 5, "session_id": "session_20261222_014936_a379d0df", "timestamp": "2026-12-21T20:19:42.732446Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20261222_014936_a379d0df", "user_input": "What are prompt injection attacks, and how would you prevent them?", "answer_preview": "Prompt injection attacks are attempts to trick an LLM into executing malicious instructions that are hidden in user input, retrieved documents, or too", "timestamp": "2026-12-21T20:19:44.298783Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2026-12-21T20:19:44.299148Z", "level": "info", "event": "Chat query handled successfully."}
