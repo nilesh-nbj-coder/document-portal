@@ -16,7 +16,7 @@ class ApiKeyManager:
     def __init__(self):
         self.api_keys = {}
         raw = os.getenv("api_keys")
-
+        log.info("Loaded api_keys from AWS secret - {raw}")
         if raw:
             try:
                 parsed = json.loads(raw)
